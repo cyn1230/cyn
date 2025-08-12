@@ -1,0 +1,19 @@
+{
+  "AGENTIC_SYSTEM_DEFAULT_MODEL": "deepseek-chat",
+  "ANALYSIS_AGENT_MODEL": "deepseek-chat",
+  "OPTIMIZATION_AGENT_MODEL_CODE": "deepseek-chat",
+  "OPTIMIZATION_AGENT_MODEL_VALID": "deepseek-chat",
+  "REFLEXION_AGENT_MODEL": "deepseek-chat",
+  "EXPERIMENT_NAME": "reflexion_experiment",
+  "date_time": "20250805_125754",
+  "base_dir": "logs/reflexion_experiment_20250805_125754",
+  "slice": 2,
+  "train_task_list": [
+    0,
+    1
+  ],
+  "INTERFACE_MODULE_NAME": "interface_ini",
+  "TEMPLATE": "vanilla",
+  "max_iterations": 8,
+  "success_threshold": 0.8
+}

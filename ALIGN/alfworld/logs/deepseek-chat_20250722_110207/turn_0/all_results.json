@@ -1,0 +1,42 @@
+{
+  "0": {
+    "train": [
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_and_place_simple-CD-None-SideTable-328/trial_T20190907_033353_099987/game.tw-pddl",
+        "score": 1,
+        "success": true
+      },
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_and_place_simple-CD-None-Dresser-318/trial_T20190907_190322_270194/game.tw-pddl",
+        "score": 0,
+        "success": true
+      }
+    ]
+  },
+  "1": {
+    "train": [
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-30/trial_T20190909_072449_110438/game.tw-pddl",
+        "score": 1,
+        "success": true
+      },
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124704_617614/game.tw-pddl",
+        "score": 0,
+        "success": true
+      }
+    ]
+  },
+  "2": {
+    "train": []
+  },
+  "3": {
+    "train": []
+  },
+  "4": {
+    "train": []
+  },
+  "5": {
+    "train": []
+  }
+}

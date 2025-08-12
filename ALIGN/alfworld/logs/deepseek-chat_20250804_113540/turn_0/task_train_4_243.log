@@ -1,0 +1,53 @@
+INFO - ========== Task ID: 4-243 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 3, a armchair 2, a armchair 1, a bed 1, a cabinet 2, a cabinet 1, a desk 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, and a sidetable 1.
+Your task is to: examine the book with the desklamp.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to desk 1
+INFO - Observation: You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 3, a creditcard 2, a houseplant 1, a keychain 2, a mug 2, a mug 1, and a remotecontrol 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine book 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: use desklamp on book 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look for desklamp in desk 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine alarmclock 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take book 3 from desk 1
+INFO - Observation: You pick up the book 3 from the desk 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine book 3 with desklamp
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look for desklamp in the room
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------

@@ -1,0 +1,53 @@
+INFO - ========== Task ID: 2-405 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot plate in fridge.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine fridge
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look around the room to locate a plate
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a book 1, a bowl 1, a fork 1, a houseplant 1, a kettle 1, a knife 2, a lettuce 2, a pan 3, a pan 2, a peppershaker 1, a saltshaker 1, a spatula 3, a tomato 2, and a winebottle 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine diningtable 1 to see if there's a plate
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 1
+INFO - Observation: You arrive at countertop 1. On the countertop 1, you see a dishsponge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 2
+INFO - Observation: You arrive at countertop 2. On the countertop 2, you see a bread 1, a dishsponge 2, a egg 1, a knife 3, a lettuce 3, a lettuce 1, a sink 1, a soapbottle 2, a statue 2, a vase 2, and a winebottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------

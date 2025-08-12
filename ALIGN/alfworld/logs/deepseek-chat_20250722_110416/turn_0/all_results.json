@@ -1,0 +1,42 @@
+{
+  "0": {
+    "train": [
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_and_place_simple-AlarmClock-None-DiningTable-329/trial_T20190909_022322_775566/game.tw-pddl",
+        "score": 1,
+        "success": true
+      },
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_and_place_simple-SprayBottle-None-CounterTop-421/trial_T20190907_152459_993909/game.tw-pddl",
+        "score": 0,
+        "success": true
+      }
+    ]
+  },
+  "1": {
+    "train": [
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_clean_then_place_in_recep-Cloth-None-Drawer-427/trial_T20190909_070356_398456/game.tw-pddl",
+        "score": 0,
+        "success": true
+      },
+      {
+        "task": "alfworld/data/json_2.1.1/train/pick_clean_then_place_in_recep-Lettuce-None-GarbageCan-17/trial_T20190907_163810_199572/game.tw-pddl",
+        "score": 0,
+        "success": true
+      }
+    ]
+  },
+  "2": {
+    "train": []
+  },
+  "3": {
+    "train": []
+  },
+  "4": {
+    "train": []
+  },
+  "5": {
+    "train": []
+  }
+}

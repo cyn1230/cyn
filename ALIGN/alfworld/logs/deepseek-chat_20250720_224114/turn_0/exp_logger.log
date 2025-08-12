@@ -1,0 +1,216 @@
+INFO - ========== Task ID: 0-25 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: put some statue on coffeetable.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to coffeetable
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine coffeetable
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a cellphone 1, a pen 1, a pencil 2, a pencil 1, and a television 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 3
+INFO - Observation: You open the drawer 3. The drawer 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 0-714 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: put a box in armchair.
+INFO - Agent Action: examine shelf 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine shelf 2
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine shelf 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine shelf 4
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine shelf 5
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine shelf 6
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine drawer 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine coffeetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine tvstand 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-463 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: clean some kettle and put it in cabinet.
+INFO - Agent Action: examine sinkbasin 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine countertop 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 1
+INFO - Observation: You arrive at countertop 1. On the countertop 1, you see a apple 3, a bread 2, a bread 1, a egg 1, a fork 2, a houseplant 1, a kettle 1, a knife 3, a knife 2, a knife 1, a lettuce 1, a mug 1, a papertowelroll 1, a peppershaker 1, a pot 1, a saltshaker 3, a spatula 1, a spoon 1, a tomato 3, a winebottle 3, and a winebottle 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take kettle 1 from countertop 1
+INFO - Observation: You pick up the kettle 1 from the countertop 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: clean kettle 1 with sinkbasin 1
+INFO - Observation: You clean the kettle 1 using the sinkbasin 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a dishsponge 1, a plate 1, and a saltshaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move kettle 1 to cabinet 1
+INFO - Observation: You move the kettle 1 to the cabinet 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-554 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: clean some cloth and put it in dresser.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a cloth 1, and a spraybottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take cloth 1 from dresser 1
+INFO - Observation: You pick up the cloth 1 from the dresser 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: use spraybottle 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: inventory
+INFO - Observation: You are carrying: a cloth 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a spraybottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take spraybottle 1 from dresser 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine spraybottle 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine dresser 1
+INFO - Observation: On the dresser 1, you see a spraybottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+

@@ -1,0 +1,43 @@
+INFO - ========== Task ID: 0-580 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, and a sidetable 1.
+Your task is to: put a creditcard in diningtable.
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a cd 3, a cd 2, a cellphone 1, a keychain 3, a keychain 2, a mug 1, a pen 1, a pencil 2, and a pencil 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: Cannot open drawer 1. It either doesn't exist or isn't openable.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a creditcard 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take creditcard 2 from drawer 2
+INFO - Observation: You pick up the creditcard 2 from the drawer 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a cd 3, a cd 2, a cellphone 1, a keychain 3, a keychain 2, a mug 1, a pen 1, a pencil 2, and a pencil 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move creditcard 2 to diningtable 1
+INFO - Observation: You move the creditcard 2 to the diningtable 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

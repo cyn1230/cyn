@@ -1,0 +1,97 @@
+{
+  "task_id": "0-432",
+  "timestamp": "20250804_113626",
+  "task_info": {
+    "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 1, a diningtable 2, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, a sidetable 1, a sofa 1, and a tvstand 1.",
+    "task_description": "Your task is to: put a book in sofa."
+  },
+  "trajectory": [
+    {
+      "step": 1,
+      "agent_action": "examine sofa 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 2,
+      "agent_action": "examine coffeetable 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 3,
+      "agent_action": "examine sidetable 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 4,
+      "agent_action": "examine drawer 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 5,
+      "agent_action": "examine tvstand 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 6,
+      "agent_action": "take book from tvstand 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 7,
+      "agent_action": "examine diningtable 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 8,
+      "agent_action": "examine drawer 2",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 9,
+      "agent_action": "examine sidetable 2",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 10,
+      "agent_action": "examine armchair 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    }
+  ],
+  "execution_log": "",
+  "failure_analysis": {
+    "total_steps": 10,
+    "last_action": "examine armchair 1",
+    "last_observation": "Nothing happens.",
+    "final_reward": false
+  }
+}

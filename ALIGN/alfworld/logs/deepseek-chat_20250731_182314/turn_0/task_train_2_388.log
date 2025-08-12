@@ -1,0 +1,48 @@
+INFO - ========== Task ID: 2-388 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot tomato in sidetable.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a mug 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a papertowelroll 1, a tomato 2, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take tomato 1 from sidetable 1
+INFO - Observation: You pick up the tomato 1 from the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to microwave 1
+INFO - Observation: You arrive at microwave 1. The microwave 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open microwave 1
+INFO - Observation: You open the microwave 1. The microwave 1 is open. In it, you see a cup 2, and a cup 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: heat tomato 1 with microwave 1
+INFO - Observation: You heat the tomato 1 using the microwave 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a papertowelroll 1, and a tomato 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move tomato 1 to sidetable 1
+INFO - Observation: You move the tomato 1 to the sidetable 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

@@ -1,0 +1,84 @@
+{
+  "total_failures": 10,
+  "failures_by_task_type": {
+    "0": 2,
+    "3": 2,
+    "5": 2,
+    "4": 2,
+    "2": 2
+  },
+  "common_failure_patterns": [],
+  "average_steps_before_failure": 10.0,
+  "failure_files": [
+    {
+      "filename": "failure_0-0_20250805_091251.json",
+      "task_id": "0-0",
+      "steps": 10,
+      "last_action": "take saltshaker 1 from countertop 3",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_3-0_20250805_091251.json",
+      "task_id": "3-0",
+      "steps": 10,
+      "last_action": "take tomato 1 from countertop 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_5-1_20250805_091254.json",
+      "task_id": "5-1",
+      "steps": 10,
+      "last_action": "go to sidetable 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_3-1_20250805_091252.json",
+      "task_id": "3-1",
+      "steps": 10,
+      "last_action": "go to countertop 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_4-0_20250805_091254.json",
+      "task_id": "4-0",
+      "steps": 10,
+      "last_action": "take keychain 3 from desk 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_2-0_20250805_091251.json",
+      "task_id": "2-0",
+      "steps": 10,
+      "last_action": "open cabinet 6",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_2-1_20250805_091253.json",
+      "task_id": "2-1",
+      "steps": 10,
+      "last_action": "take cup 1 from microwave 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_4-1_20250805_091253.json",
+      "task_id": "4-1",
+      "steps": 10,
+      "last_action": "use desklamp 1 on bowl 3",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_5-0_20250805_091246.json",
+      "task_id": "5-0",
+      "steps": 10,
+      "last_action": "take soapbar 2 from cabinet 4",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_0-1_20250805_091253.json",
+      "task_id": "0-1",
+      "steps": 10,
+      "last_action": "go to shelf 2",
+      "final_reward": false
+    }
+  ]
+}

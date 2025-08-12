@@ -1,0 +1,20 @@
+{
+  "AGENTIC_SYSTEM_DEFAULT_MODEL": "Qwen2.5-7B-Instruct",
+  "ANALYSIS_AGENT_MODEL": "gpt-4.1-2025-04-14",
+  "OPTIMIZATION_AGENT_MODEL_CODE": "gemini-2.5-pro-exp-03-25",
+  "OPTIMIZATION_AGENT_MODEL_VALID": "gpt-4.1-2025-04-14",
+  "EXPERIMENT_NAME": "vanilla_gpt41_gemini25_gpt41",
+  "date_time": "20250714_100936",
+  "base_dir": "alfworld/logs/vanilla_gpt41_gemini25_gpt41_20250714_100936",
+  "slice": 3,
+  "train_task_list": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "INTERFACE_MODULE_NAME": "interface_ini",
+  "TEMPLATE": "vanilla"
+}

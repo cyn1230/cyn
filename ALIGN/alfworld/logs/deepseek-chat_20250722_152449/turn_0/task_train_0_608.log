@@ -1,0 +1,218 @@
+INFO - ========== Task ID: 0-608 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 2, a dresser 1, a garbagecan 1, a shelf 2, a shelf 1, a sidetable 2, and a sidetable 1.
+Your task is to: put some pencil on dresser.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a cellphone 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 3
+INFO - Observation: You open the drawer 3. The drawer 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 4
+INFO - Observation: You arrive at drawer 4. The drawer 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 4
+INFO - Observation: You open the drawer 4. The drawer 4 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 5
+INFO - Observation: You arrive at drawer 5. On the drawer 5, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 5
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 6
+INFO - Observation: You arrive at drawer 6. On the drawer 6, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 6
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 7
+INFO - Observation: You arrive at drawer 7. The drawer 7 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 7
+INFO - Observation: You open the drawer 7. The drawer 7 is open. In it, you see a pen 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take pen 2 from drawer 7
+INFO - Observation: You pick up the pen 2 from the drawer 7.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move pen 2 to dresser 1
+INFO - Observation: You move the pen 2 to the dresser 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 8
+INFO - Observation: You arrive at drawer 8. The drawer 8 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 8
+INFO - Observation: You open the drawer 8. The drawer 8 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 9
+INFO - Observation: You arrive at drawer 9. The drawer 9 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 9
+INFO - Observation: You open the drawer 9. The drawer 9 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 10
+INFO - Observation: You arrive at drawer 10. The drawer 10 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 10
+INFO - Observation: You open the drawer 10. The drawer 10 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 11
+INFO - Observation: You arrive at drawer 11. The drawer 11 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 11
+INFO - Observation: You open the drawer 11. The drawer 11 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 12
+INFO - Observation: You arrive at drawer 12. The drawer 12 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 12
+INFO - Observation: You open the drawer 12. The drawer 12 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 13
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 14
+INFO - Observation: You arrive at drawer 14. The drawer 14 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 14
+INFO - Observation: You open the drawer 14. The drawer 14 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 15
+INFO - Observation: You arrive at drawer 15. The drawer 15 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 15
+INFO - Observation: You open the drawer 15. The drawer 15 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 16
+INFO - Observation: You arrive at drawer 16. The drawer 16 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 16
+INFO - Observation: You open the drawer 16. The drawer 16 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 1
+INFO - Observation: You arrive at shelf 1. On the shelf 1, you see a vase 3, and a vase 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 2
+INFO - Observation: You arrive at shelf 2. On the shelf 2, you see a alarmclock 3, and a bowl 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 1, a cd 1, and a creditcard 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 2
+INFO - Observation: You arrive at sidetable 2. On the sidetable 2, you see a alarmclock 2, a pen 1, a pencil 1, and a vase 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take pencil 1 from sidetable 2
+INFO - Observation: You pick up the pencil 1 from the sidetable 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a pen 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move pencil 1 to dresser 1
+INFO - Observation: You move the pencil 1 to the dresser 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

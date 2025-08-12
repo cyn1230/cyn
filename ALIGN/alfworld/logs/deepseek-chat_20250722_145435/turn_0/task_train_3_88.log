@@ -1,0 +1,253 @@
+INFO - ========== Task ID: 3-88 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some pot and put it in diningtable.
+INFO - Agent Action: examine fridge 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a lettuce 1, a mug 1, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine diningtable 1
+INFO - Observation: On the diningtable 1, you see a lettuce 1, a mug 1, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. On the cabinet 3, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine cabinet 3
+INFO - Observation: On the cabinet 3, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a soapbottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 5
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 6
+INFO - Observation: You arrive at cabinet 6. The cabinet 6 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 6
+INFO - Observation: You open the cabinet 6. The cabinet 6 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 7
+INFO - Observation: You arrive at cabinet 7. The cabinet 7 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 7
+INFO - Observation: You open the cabinet 7. The cabinet 7 is open. In it, you see a peppershaker 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 8
+INFO - Observation: You arrive at cabinet 8. The cabinet 8 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 8
+INFO - Observation: You open the cabinet 8. The cabinet 8 is open. In it, you see a plate 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 9
+INFO - Observation: You arrive at cabinet 9. The cabinet 9 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 9
+INFO - Observation: You open the cabinet 9. The cabinet 9 is open. In it, you see a bowl 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 10
+INFO - Observation: You arrive at cabinet 10. The cabinet 10 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 10
+INFO - Observation: You open the cabinet 10. The cabinet 10 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 11
+INFO - Observation: You arrive at cabinet 11. The cabinet 11 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 11
+INFO - Observation: You open the cabinet 11. The cabinet 11 is open. In it, you see a dishsponge 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 12
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 13
+INFO - Observation: You arrive at cabinet 13. The cabinet 13 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 13
+INFO - Observation: You open the cabinet 13. The cabinet 13 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 14
+INFO - Observation: You arrive at cabinet 14. The cabinet 14 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 14
+INFO - Observation: You open the cabinet 14. The cabinet 14 is open. In it, you see a peppershaker 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 15
+INFO - Observation: You arrive at cabinet 15. The cabinet 15 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 15
+INFO - Observation: You open the cabinet 15. The cabinet 15 is open. In it, you see a cup 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 16
+INFO - Observation: You arrive at cabinet 16. On the cabinet 16, you see a soapbottle 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine cabinet 16
+INFO - Observation: On the cabinet 16, you see a soapbottle 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 17
+INFO - Observation: You arrive at cabinet 17. The cabinet 17 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 17
+INFO - Observation: You open the cabinet 17. The cabinet 17 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 18
+INFO - Observation: You arrive at cabinet 18. The cabinet 18 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 18
+INFO - Observation: You open the cabinet 18. The cabinet 18 is open. In it, you see a plate 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 19
+INFO - Observation: You arrive at cabinet 19. The cabinet 19 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 19
+INFO - Observation: You open the cabinet 19. The cabinet 19 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 20
+INFO - Observation: You arrive at cabinet 20. The cabinet 20 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 20
+INFO - Observation: You open the cabinet 20. The cabinet 20 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 21
+INFO - Observation: You arrive at cabinet 21. The cabinet 21 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 21
+INFO - Observation: You open the cabinet 21. The cabinet 21 is open. In it, you see a plate 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 22
+INFO - Observation: You arrive at cabinet 22. The cabinet 22 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 22
+INFO - Observation: You open the cabinet 22. The cabinet 22 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 23
+INFO - Observation: You arrive at cabinet 23. The cabinet 23 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 23
+INFO - Observation: You open the cabinet 23. The cabinet 23 is open. In it, you see a saltshaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: True
+INFO - ---------------------------------

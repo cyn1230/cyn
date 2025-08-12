@@ -1,0 +1,18 @@
+=== Failure Analysis for Task 0-3 ===
+Timestamp: 20250805_084143
+Task: Your task is to: put a pencil in shelf.
+Initial Observation: You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 2, a desk 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.
+Total Steps: 10
+Execution Log:
+
+Trajectory:
+Step 0: {'step': 1, 'agent_action': 'ACTION go to desk 1', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 1: {'step': 2, 'agent_action': 'ACTION examine desk 1', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 2: {'step': 3, 'agent_action': 'ACTION go to desk 2', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 3: {'step': 4, 'agent_action': 'ACTION examine desk 2', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 4: {'step': 5, 'agent_action': 'ACTION go to drawer 1', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 5: {'step': 6, 'agent_action': 'ACTION open drawer 1', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 6: {'step': 7, 'agent_action': 'ACTION examine drawer 1', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 7: {'step': 8, 'agent_action': 'ACTION go to drawer 2', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 8: {'step': 9, 'agent_action': 'ACTION open drawer 2', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}
+Step 9: {'step': 10, 'agent_action': 'ACTION examine drawer 2', 'observation': 'Nothing happens.', 'reward': False, 'done': False, 'log_content': ''}

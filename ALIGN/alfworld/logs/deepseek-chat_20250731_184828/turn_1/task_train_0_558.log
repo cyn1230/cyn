@@ -1,0 +1,63 @@
+INFO - ========== Task ID: 0-558 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 3, a diningtable 2, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a peppershaker in sidetable.
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a apple 3, a apple 1, a cup 2, a egg 1, a potato 1, and a spoon 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a bowl 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see a bowl 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see a cup 1, and a soapbottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a peppershaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take peppershaker 1 from cabinet 4
+INFO - Observation: You pick up the peppershaker 1 from the cabinet 4.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a apple 3, a apple 1, a cup 2, a egg 1, a potato 1, and a spoon 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move peppershaker 1 to sidetable 1
+INFO - Observation: You move the peppershaker 1 to the sidetable 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

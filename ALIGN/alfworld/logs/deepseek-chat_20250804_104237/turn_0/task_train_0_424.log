@@ -1,0 +1,53 @@
+INFO - ========== Task ID: 0-424 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 2, a coffeetable 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 2, a dresser 1, a garbagecan 1, a ottoman 1, and a sofa 1.
+Your task is to: put some newspaper on ottoman.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to ottoman 1
+INFO - Observation: You arrive at ottoman 1. On the ottoman 1, you see a laptop 3, a laptop 2, and a remotecontrol 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine dresser 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a statue 1, a television 1, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine drawer 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------

@@ -1,0 +1,88 @@
+INFO - ========== Task ID: 4-88 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: examine the tissuebox with the desklamp.
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a keychain 1, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine sidetable 1
+INFO - Observation: On the sidetable 1, you see a desklamp 1, a keychain 1, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 1
+INFO - Observation: You arrive at shelf 1. On the shelf 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 2
+INFO - Observation: You arrive at shelf 2. On the shelf 2, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 3
+INFO - Observation: You arrive at shelf 3. On the shelf 3, you see a watch 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 4
+INFO - Observation: You arrive at shelf 4. On the shelf 4, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 5
+INFO - Observation: You arrive at shelf 5. On the shelf 5, you see a watch 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 6
+INFO - Observation: You arrive at shelf 6. On the shelf 6, you see a newspaper 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to coffeetable 1
+INFO - Observation: You arrive at coffeetable 1. On the coffeetable 1, you see a box 2, a statue 1, and a tissuebox 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take tissuebox 1 from coffeetable 1
+INFO - Observation: You pick up the tissuebox 1 from the coffeetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a keychain 1, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: use desklamp 1
+INFO - Observation: You turn on the desklamp 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

@@ -1,0 +1,239 @@
+{
+  "timestamp": "2025-08-05T08:45:59.316875",
+  "total_failures": 12,
+  "failure_analyses": [
+    {
+      "task_id": "1-0",
+      "task_description": "Your task is to: put a clean plate in countertop.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "missing_clean_action_for_cleaning_task"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks"
+      ]
+    },
+    {
+      "task_id": "5-0",
+      "task_description": "Your task is to: put two soapbar in garbagecan.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "4-1",
+      "task_description": "Your task is to: examine the bowl with the desklamp.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "take_action_failed",
+        "take_action_failed",
+        "move_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "2-1",
+      "task_description": "Your task is to: heat some egg and put it in garbagecan.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed",
+        "move_action_failed",
+        "take_action_failed",
+        "move_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "5-1",
+      "task_description": "Your task is to: put two pillow in sofa.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks"
+      ]
+    },
+    {
+      "task_id": "0-1",
+      "task_description": "Your task is to: put a vase in safe.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "0-0",
+      "task_description": "Your task is to: put some saltshaker on drawer.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks"
+      ]
+    },
+    {
+      "task_id": "3-0",
+      "task_description": "Your task is to: put a cool tomato in microwave.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed",
+        "move_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "4-0",
+      "task_description": "Your task is to: look at bowl under the desklamp.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "move_action_failed",
+        "take_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add retry mechanism for failed actions",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "2-0",
+      "task_description": "Your task is to: put a hot mug in coffeemachine.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions"
+      ]
+    },
+    {
+      "task_id": "1-1",
+      "task_description": "Your task is to: put a clean soapbar in countertop.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "missing_clean_action_for_cleaning_task"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks"
+      ]
+    },
+    {
+      "task_id": "3-1",
+      "task_description": "Your task is to: cool some lettuce and put it in countertop.",
+      "total_steps": 10,
+      "failure_patterns": [
+        "max_steps_reached_without_success"
+      ],
+      "potential_issues": [
+        "missing_take_action_for_placement_task",
+        "take_action_failed"
+      ],
+      "improvement_suggestions": [
+        "Improve planning to complete tasks within limits",
+        "Add explicit object pickup for placement tasks",
+        "Add retry mechanism for failed actions"
+      ]
+    }
+  ],
+  "common_failure_patterns": {
+    "max_steps_reached_without_success": 12
+  },
+  "common_issues": {
+    "missing_take_action_for_placement_task": 10,
+    "missing_clean_action_for_cleaning_task": 2,
+    "take_action_failed": 10,
+    "move_action_failed": 5
+  },
+  "improvement_suggestions": [
+    "Add retry mechanism for failed actions",
+    "Add explicit object pickup for placement tasks",
+    "Improve planning to complete tasks within limits"
+  ],
+  "summary": {
+    "most_common_pattern": [
+      "max_steps_reached_without_success",
+      12
+    ],
+    "most_common_issue": [
+      "missing_take_action_for_placement_task",
+      10
+    ],
+    "average_steps": 10.0
+  }
+}

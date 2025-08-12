@@ -1,0 +1,20 @@
+{
+  "AGENTIC_SYSTEM_DEFAULT_MODEL": "deepseek-chat",
+  "ANALYSIS_AGENT_MODEL": "deepseek-chat",
+  "OPTIMIZATION_AGENT_MODEL_CODE": "deepseek-chat",
+  "OPTIMIZATION_AGENT_MODEL_VALID": "deepseek-chat",
+  "EXPERIMENT_NAME": "deepseek-chat",
+  "date_time": "20250731_184828",
+  "base_dir": "alfworld/logs/deepseek-chat_20250731_184828",
+  "slice": 3,
+  "train_task_list": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "INTERFACE_MODULE_NAME": "interface_ini",
+  "TEMPLATE": "vanilla"
+}

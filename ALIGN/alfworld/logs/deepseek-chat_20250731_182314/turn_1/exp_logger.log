@@ -1,0 +1,967 @@
+INFO - ========== Task ID: 0-344 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 4, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a tomato in microwave.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, and a potato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 1
+INFO - Observation: You arrive at countertop 1. On the countertop 1, you see a egg 1, a peppershaker 1, and a soapbottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 2
+INFO - Observation: You arrive at countertop 2. On the countertop 2, you see a bowl 1, and a kettle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 3
+INFO - Observation: You arrive at countertop 3. On the countertop 3, you see a bowl 3, a bread 1, a butterknife 1, a egg 2, a plate 3, a plate 2, a spatula 1, a spoon 2, and a spoon 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 4
+INFO - Observation: You arrive at countertop 4. On the countertop 4, you see a bread 2, a butterknife 2, a lettuce 1, a pan 1, a peppershaker 3, a pot 3, a spoon 3, a tomato 2, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take tomato 1 from countertop 4
+INFO - Observation: You pick up the tomato 1 from the countertop 4.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to microwave 1
+INFO - Observation: You arrive at microwave 1. The microwave 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open microwave 1
+INFO - Observation: You open the microwave 1. The microwave 1 is open. In it, you see a cup 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move tomato 1 to microwave 1
+INFO - Observation: You move the tomato 1 to the microwave 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 0-630 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 6, a stoveburner 5, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put some kettle on stoveburner.
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a mug 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look
+INFO - Observation: You are facing the cabinet 2, and cabinet 1. Next to it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see a kettle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take kettle 1 from cabinet 3
+INFO - Observation: You pick up the kettle 1 from the cabinet 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to stoveburner 1
+INFO - Observation: You arrive at stoveburner 1. On the stoveburner 1, you see a pot 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to stoveburner 2
+INFO - Observation: You arrive at stoveburner 2. On the stoveburner 2, you see a pot 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to stoveburner 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 0-788 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 14, a shelf 13, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, and a sidetable 1.
+Your task is to: put some watch on diningtable.
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a cd 1, a mug 1, a pen 1, and a pencil 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see a keychain 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a keychain 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 2, a creditcard 3, a pen 3, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take watch 1 from sidetable 1
+INFO - Observation: You pick up the watch 1 from the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a cd 1, a mug 1, a pen 1, and a pencil 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move watch 1 to diningtable 1
+INFO - Observation: You move the watch 1 to the diningtable 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-271 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 3, a diningtable 2, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: clean some mug and put it in coffeemachine.
+INFO - Agent Action: ACTION go to cabinet 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION look
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION examine cabinet 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION open cabinet 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION take mug from cabinet 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION go to sinkbasin 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION clean mug with sinkbasin 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION go to coffeemachine 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION move mug to coffeemachine 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: ACTION examine coffeemachine 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-334 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: clean some knife and put it in diningtable.
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a fork 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 3
+INFO - Observation: You open the drawer 3. The drawer 3 is open. In it, you see a peppershaker 3, a spatula 1, and a spoon 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. On the cabinet 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-645 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a clean mug in coffeemachine.
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a kettle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a mug 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine mug 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take mug 1 from cabinet 4
+INFO - Observation: You pick up the mug 1 from the cabinet 4.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 2-255 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some egg and put it in countertop.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a mug 2, a mug 1, and a tomato 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see a bowl 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take bowl 1 from cabinet 3
+INFO - Observation: You pick up the bowl 1 from the cabinet 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is open. In it, you see a apple 2, a mug 2, a mug 1, and a tomato 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 2-375 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot mug in shelf.
+INFO - Agent Action: go to shelf 1
+INFO - Observation: You arrive at shelf 1. On the shelf 1, you see a vase 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a vase 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 5
+INFO - Observation: You arrive at cabinet 5. The cabinet 5 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 2-382 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some egg and put it in diningtable.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a bread 2, and a plate 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see a peppershaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a cup 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 3-251 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some egg and put it in microwave.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a bowl 2, a bowl 1, a lettuce 3, a lettuce 2, a lettuce 1, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine bowl 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine bowl 2
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to microwave 1
+INFO - Observation: You arrive at microwave 1. The microwave 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine microwave 1
+INFO - Observation: The microwave 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open microwave 1
+INFO - Observation: You open the microwave 1. The microwave 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is open. In it, you see a apple 2, a bowl 2, a bowl 1, a lettuce 3, a lettuce 2, a lettuce 1, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take bowl 1 from fridge 1
+INFO - Observation: You pick up the bowl 1 from the fridge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine bowl 1
+INFO - Observation: This is a normal bowl 1. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 3-274 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a cool potato in microwave.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a cup 2, a lettuce 2, a mug 2, a plate 3, and a tomato 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a ladle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 3
+INFO - Observation: You arrive at cabinet 3. The cabinet 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 3
+INFO - Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see a winebottle 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 4
+INFO - Observation: You arrive at cabinet 4. The cabinet 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 4
+INFO - Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a dishsponge 2, and a ladle 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 3-496 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 3, a diningtable 2, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some potato and put it in sidetable.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a dishsponge 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 2
+INFO - Observation: You arrive at diningtable 2. On the diningtable 2, you see a cup 2, a plate 1, a potato 2, and a saltshaker 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take potato 2 from diningtable 2
+INFO - Observation: You pick up the potato 2 from the diningtable 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move potato 2 to fridge 1
+INFO - Observation: You move the potato 2 to the fridge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: close fridge 1
+INFO - Observation: You close the fridge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a apple 2, a bread 1, a butterknife 2, a cup 1, a egg 2, a egg 1, a peppershaker 3, a peppershaker 2, and a peppershaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 4-181 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, a safe 1, and a sidetable 1.
+Your task is to: examine the alarmclock with the desklamp.
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take alarmclock from sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine alarmclock with desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look around sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a alarmclock 1, a bowl 1, a creditcard 3, a creditcard 2, a creditcard 1, a keychain 2, a keychain 1, and a laptop 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take alarmclock 1 from dresser 1
+INFO - Observation: You pick up the alarmclock 1 from the dresser 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine alarmclock 1 with desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: use desklamp 1
+INFO - Observation: You turn on the desklamp 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 4-209 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a coffeetable 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: look at plate under the desklamp.
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, and a plate 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine plate 2
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move desklamp 1 to sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take plate 2 from sidetable 1
+INFO - Observation: You pick up the plate 2 from the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move plate 2 to sidetable 1
+INFO - Observation: You move the plate 2 to the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from sidetable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine plate 2 under desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move desklamp 1 to plate 2
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take plate 2 from sidetable 1
+INFO - Observation: You pick up the plate 2 from the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 4-259 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.
+Your task is to: examine the alarmclock with the desklamp.
+INFO - Agent Action: go to desk 1
+INFO - Observation: You arrive at desk 1. On the desk 1, you see a bowl 1, a desklamp 1, and a keychain 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from desk 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look
+INFO - Observation: You are facing the desk 1. Next to it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sidetable 1
+INFO - Observation: You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 2, a alarmclock 1, a cd 1, and a mug 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take alarmclock 1 from sidetable 1
+INFO - Observation: You pick up the alarmclock 1 from the sidetable 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to desk 1
+INFO - Observation: You arrive at desk 1. On the desk 1, you see a bowl 1, a desklamp 1, and a keychain 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take desklamp 1 from desk 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: use desklamp 1 with alarmclock 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine alarmclock 1 with desklamp 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 5-269 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 1, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.
+Your task is to: find two cd and put them in drawer.
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a pencil 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 3
+INFO - Observation: You open the drawer 3. The drawer 3 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 4
+INFO - Observation: You arrive at drawer 4. The drawer 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 4
+INFO - Observation: You open the drawer 4. The drawer 4 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 5
+INFO - Observation: You arrive at drawer 5. The drawer 5 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 5
+INFO - Observation: You open the drawer 5. The drawer 5 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 5-318 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.
+Your task is to: find two keychain and put them in armchair.
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 2
+INFO - Observation: You arrive at cabinet 2. The cabinet 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 2
+INFO - Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see a box 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine box 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take box 1 from cabinet 2
+INFO - Observation: You pick up the box 1 from the cabinet 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine box 1
+INFO - Observation: This is a normal box 1. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move box 1 to cabinet 2
+INFO - Observation: You move the box 1 to the cabinet 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 5-491 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put two ladle in drawer.
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a dishsponge 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 3
+INFO - Observation: You open the drawer 3. The drawer 3 is open. In it, you see a peppershaker 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 4
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine drawer 4
+INFO - Observation: The drawer 4 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 4
+INFO - Observation: You open the drawer 4. The drawer 4 is open. In it, you see a saltshaker 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 5
+INFO - Observation: You arrive at drawer 5. The drawer 5 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+

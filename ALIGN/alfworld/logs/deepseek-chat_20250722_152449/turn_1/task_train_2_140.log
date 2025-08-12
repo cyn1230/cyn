@@ -1,0 +1,123 @@
+INFO - ========== Task ID: 2-140 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some egg and put it in sidetable.
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a cup 1, a egg 1, and a potato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take egg 1 from fridge 1
+INFO - Observation: You pick up the egg 1 from the fridge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to microwave 1
+INFO - Observation: You arrive at microwave 1. The microwave 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open microwave 1
+INFO - Observation: You open the microwave 1. The microwave 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move egg 1 to microwave 1
+INFO - Observation: You move the egg 1 to the microwave 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: close microwave 1
+INFO - Observation: You close the microwave 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: heat egg 1 with microwave 1
+INFO - Observation: Heating failed. Verify: 1) Door is closed 2) Contains item 3) Hands are empty
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: appliance status
+INFO - Observation: Appliance Status:
+Microwave: closed, 
+heating, 
+contains: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: check microwave
+INFO - Observation: Microwave state:
+ - Door: closed
+ - Status: heating
+ - Contents: egg
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------

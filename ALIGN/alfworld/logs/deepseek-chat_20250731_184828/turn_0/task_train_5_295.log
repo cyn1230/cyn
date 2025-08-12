@@ -1,0 +1,78 @@
+INFO - ========== Task ID: 5-295 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.
+Your task is to: put two book in drawer.
+INFO - Agent Action: look
+INFO - Observation: You are in the middle of a room. Looking quickly around you, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to desk 1
+INFO - Observation: You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 4, a bowl 2, a cd 3, a cd 2, a creditcard 2, a laptop 3, a mug 3, a mug 2, a mug 1, a pen 1, a pencil 3, a pencil 2, a pencil 1, and a statue 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take book 4 from desk 1
+INFO - Observation: You pick up the book 4 from the desk 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine drawer 1
+INFO - Observation: On the drawer 1, you see a keychain 2, and a pen 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move book 4 to drawer 1
+INFO - Observation: You move the book 4 to the drawer 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to desk 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: look
+INFO - Observation: You are facing the desk 1, drawer 3, drawer 2, and drawer 1. Next to it, you see a book 4.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take book 4 from desk 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine desk 1
+INFO - Observation: On the desk 1, you see a alarmclock 1, a bowl 2, a cd 3, a cd 2, a creditcard 2, a laptop 3, a mug 3, a mug 2, a mug 1, a pen 1, a pencil 3, a pencil 2, a pencil 1, and a statue 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to shelf 1
+INFO - Observation: You arrive at shelf 1. On the shelf 1, you see a alarmclock 2, a book 3, a bowl 1, a creditcard 3, a creditcard 1, a desklamp 1, and a pen 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take book 3 from shelf 1
+INFO - Observation: You pick up the book 3 from the shelf 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. On the drawer 1, you see a book 4, a keychain 2, and a pen 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move book 3 to drawer 1
+INFO - Observation: You move the book 3 to the drawer 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

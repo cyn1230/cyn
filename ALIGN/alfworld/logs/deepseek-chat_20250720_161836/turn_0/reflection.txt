@@ -1,0 +1,23 @@
+【失败反思】  
+1. **无效搜索策略**：智能体在多个任务中反复检查空容器（如cabinet 1-4），未能有效定位目标物体（soapbottle/potato/kettle），导致动作冗余。例如，Task 0-622中连续打开4个空柜子，Task 1-358中重复检查空柜台和柜子。  
+2. **动作逻辑缺陷**：  
+   - Task 0-622：未优先检查更可能存放soapbottle的位置（如sinkbasin或countertop）。  
+   - Task 1-14：在找到potato后未直接执行`put`操作，而是冗余检查属性（如`examine potato 1`）。  
+   - Task 1-358：未尝试搜索其他可能区域（如diningtable或coffeemachine附近）。  
+3. **环境交互问题**：部分动作（如`examine fridge 1`）未触发有效反馈，但智能体仍重复尝试，缺乏适应性。  
+
+【改进建议】  
+1. **优化搜索策略**：  
+   - **优先级机制**：根据物体类型预设搜索顺序（如soapbottle优先查sinkbasin，kettle优先查countertop/coffeemachine）。  
+   - **记忆功能**：记录已检查的空容器，避免重复访问。  
+2. **动作逻辑增强**：  
+   - **任务分解**：明确分步目标（如“定位物体→清洁→放置”），减少冗余动作（如Task 1-14中清洁后应立即放置）。  
+   - **条件判断**：若连续多次操作无效（如`examine`无反馈），则切换策略（如改用`look around`）。  
+3. **环境反馈处理**：  
+   - **忽略无效动作**：若某动作（如`examine fridge 1`）多次返回"Nothing happens"，则跳过此类操作。  
+   - **动态调整**：根据物体属性（如"cold potato"）触发后续动作（如清洁）。  
+4. **引入探索机制**：在长期未找到目标时，随机探索未访问区域（如Task 1-358中的diningtable）。  
+
+**示例改进流程（Task 1-14）**：  
+1. 直接`open fridge 1` → 发现potato → `take potato 1` → `clean potato 1` → `put potato 1 in countertop`。  
+2. 若`clean`失败，尝试`sinkbasin`或`microwave`（解冻）。

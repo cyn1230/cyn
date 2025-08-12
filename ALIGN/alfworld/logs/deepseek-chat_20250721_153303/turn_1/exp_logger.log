@@ -1,0 +1,211 @@
+INFO - ========== Task ID: 0-432 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 1, a diningtable 2, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, a sidetable 1, a sofa 1, and a tvstand 1.
+Your task is to: put a book in sofa.
+INFO - Agent Action: go to sofa 1
+INFO - Observation: You arrive at sofa 1. On the sofa 1, you see a pillow 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine sofa 1
+INFO - Observation: On the sofa 1, you see a pillow 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see a pencil 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see a keychain 2, and a watch 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to tvstand 1
+INFO - Observation: You arrive at tvstand 1. On the tvstand 1, you see a laptop 1, a pen 1, and a television 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine tvstand 1
+INFO - Observation: On the tvstand 1, you see a laptop 1, a pen 1, and a television 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to coffeetable 1
+INFO - Observation: You arrive at coffeetable 1. On the coffeetable 1, you see a creditcard 1, a keychain 1, a newspaper 2, a newspaper 1, a remotecontrol 1, a tissuebox 1, and a vase 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine coffeetable 1
+INFO - Observation: On the coffeetable 1, you see a creditcard 1, a keychain 1, a newspaper 2, a newspaper 1, a remotecontrol 1, a tissuebox 1, and a vase 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 0-452 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a diningtable 2, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: put a creditcard in sofa.
+INFO - Agent Action: go to sofa 1
+INFO - Observation: You arrive at sofa 1. On the sofa 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sofa 2
+INFO - Observation: You arrive at sofa 2. On the sofa 2, you see a pillow 1, and a remotecontrol 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine sofa 2
+INFO - Observation: On the sofa 2, you see a pillow 1, and a remotecontrol 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to dresser 1
+INFO - Observation: You arrive at dresser 1. On the dresser 1, you see a laptop 2, a laptop 1, and a statue 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine dresser 1
+INFO - Observation: On the dresser 1, you see a laptop 2, a laptop 1, and a statue 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 2
+INFO - Observation: You arrive at drawer 2. The drawer 2 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 2
+INFO - Observation: You open the drawer 2. The drawer 2 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 3
+INFO - Observation: You arrive at drawer 3. The drawer 3 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-456 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a clean soapbar in toilet.
+INFO - Agent Action: examine cabinet 1
+INFO - Observation: You are currently at the middle of a room. You need to 'go to cabinet 1' first before examineing it.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to cabinet 1
+INFO - Observation: You arrive at cabinet 1. The cabinet 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open cabinet 1
+INFO - Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a soapbar 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine soapbar 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take soapbar 3 from cabinet 1
+INFO - Observation: You pick up the soapbar 3 from the cabinet 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine soapbar 3
+INFO - Observation: There's nothing special about soapbar 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: clean soapbar 3 with sinkbasin 1
+INFO - Observation: You clean the soapbar 3 using the sinkbasin 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to toilet 1
+INFO - Observation: You arrive at toilet 1. On the toilet 1, you see a spraybottle 3, and a toiletpaper 2.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move soapbar 3 to toilet 1
+INFO - Observation: You move the soapbar 3 to the toilet 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+
+INFO - ========== Task ID: 1-52 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a clean dishsponge in drawer.
+INFO - Agent Action: examine countertop 1
+INFO - Observation: You are currently at the middle of a room. You need to 'go to countertop 1' first before examineing it.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to countertop 1
+INFO - Observation: You arrive at countertop 1. On the countertop 1, you see a dishsponge 4, a dishsponge 3, a dishsponge 2, a soapbar 1, a tissuebox 3, and a toiletpaper 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine dishsponge 4
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take dishsponge 4 from countertop 1
+INFO - Observation: You pick up the dishsponge 4 from the countertop 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: clean dishsponge 4 with sinkbasin 1
+INFO - Observation: You clean the dishsponge 4 using the sinkbasin 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to drawer 1
+INFO - Observation: You arrive at drawer 1. The drawer 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open drawer 1
+INFO - Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move dishsponge 4 to drawer 1
+INFO - Observation: You move the dishsponge 4 to the drawer 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------
+

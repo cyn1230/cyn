@@ -1,0 +1,97 @@
+{
+  "task_id": "5-7",
+  "timestamp": "20250805_084141",
+  "task_info": {
+    "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, and a sofa 1.",
+    "task_description": "Your task is to: find two pillow and put them in sofa."
+  },
+  "trajectory": [
+    {
+      "step": 1,
+      "agent_action": "look",
+      "observation": "You are in the middle of a room. Looking quickly around you, you see nothing.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 2,
+      "agent_action": "go to sofa 1",
+      "observation": "You arrive at sofa 1. On the sofa 1, you see nothing.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 3,
+      "agent_action": "examine sofa 1",
+      "observation": "On the sofa 1, you see nothing.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 4,
+      "agent_action": "go to armchair 1",
+      "observation": "You arrive at armchair 1. On the armchair 1, you see a pillow 2, a pillow 1, and a remotecontrol 1.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 5,
+      "agent_action": "take pillow 1 from armchair 1",
+      "observation": "You pick up the pillow 1 from the armchair 1.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 6,
+      "agent_action": "take pillow 2 from armchair 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 7,
+      "agent_action": "move pillow 1 to sofa 1",
+      "observation": "Nothing happens.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 8,
+      "agent_action": "go to sofa 1",
+      "observation": "You arrive at sofa 1. On the sofa 1, you see nothing.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 9,
+      "agent_action": "move pillow 1 to sofa 1",
+      "observation": "You move the pillow 1 to the sofa 1.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    },
+    {
+      "step": 10,
+      "agent_action": "go to armchair 1",
+      "observation": "You arrive at armchair 1. On the armchair 1, you see a pillow 2, and a remotecontrol 1.",
+      "reward": false,
+      "done": false,
+      "log_content": ""
+    }
+  ],
+  "execution_log": "",
+  "failure_analysis": {
+    "total_steps": 10,
+    "last_action": "go to armchair 1",
+    "last_observation": "You arrive at armchair 1. On the armchair 1, you see a pillow 2, and a remotecontrol 1.",
+    "final_reward": false
+  }
+}

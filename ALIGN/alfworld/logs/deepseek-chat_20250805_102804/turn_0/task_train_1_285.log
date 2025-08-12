@@ -1,0 +1,53 @@
+INFO - ========== Task ID: 1-285 ==========
+INFO - Task: You are in the middle of a room. Looking quickly around you, you see a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a clean apple in diningtable.
+INFO - Agent Action: examine diningtable 1
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to fridge 1
+INFO - Observation: You arrive at fridge 1. The fridge 1 is closed.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: open fridge 1
+INFO - Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 3, a apple 2, a cup 1, a plate 1, and a pot 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine apple 3
+INFO - Observation: Nothing happens.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: take apple 3 from fridge 1
+INFO - Observation: You pick up the apple 3 from the fridge 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: examine apple 3
+INFO - Observation: This is a cold apple 3.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to sinkbasin 1
+INFO - Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see a cup 2, a knife 1, a potato 1, a spatula 2, a spatula 1, and a spoon 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: clean apple 3 with sinkbasin 1
+INFO - Observation: You clean the apple 3 using the sinkbasin 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: go to diningtable 1
+INFO - Observation: You arrive at diningtable 1. On the diningtable 1, you see a bread 1, a butterknife 2, a fork 2, a lettuce 1, a mug 1, a pan 1, a plate 3, a plate 2, a soapbottle 2, a spatula 3, and a tomato 1.
+INFO - Reward: False
+INFO - Done: False
+INFO - ---------------------------------
+INFO - Agent Action: move apple 3 to diningtable 1
+INFO - Observation: You move the apple 3 to the diningtable 1.
+INFO - Reward: True
+INFO - Done: True
+INFO - ---------------------------------

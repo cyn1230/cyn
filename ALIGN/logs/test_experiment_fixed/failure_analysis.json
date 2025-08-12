@@ -1,0 +1,99 @@
+{
+  "total_failures": 12,
+  "failures_by_task_type": {
+    "1": 2,
+    "5": 2,
+    "4": 2,
+    "2": 2,
+    "0": 2,
+    "3": 2
+  },
+  "common_failure_patterns": [],
+  "average_steps_before_failure": 10.0,
+  "failure_files": [
+    {
+      "filename": "failure_1-0_20250805_084555.json",
+      "task_id": "1-0",
+      "steps": 10,
+      "last_action": "ACTION open fridge 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_5-0_20250805_084553.json",
+      "task_id": "5-0",
+      "steps": 10,
+      "last_action": "take soapbar 2 from cabinet 4",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_4-1_20250805_084557.json",
+      "task_id": "4-1",
+      "steps": 10,
+      "last_action": "move bowl 2 to desklamp 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_2-1_20250805_084557.json",
+      "task_id": "2-1",
+      "steps": 10,
+      "last_action": "go to countertop 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_5-1_20250805_084556.json",
+      "task_id": "5-1",
+      "steps": 10,
+      "last_action": "go to drawer 2",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_0-1_20250805_084554.json",
+      "task_id": "0-1",
+      "steps": 10,
+      "last_action": "go to safe 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_0-0_20250805_084558.json",
+      "task_id": "0-0",
+      "steps": 10,
+      "last_action": "go to countertop 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_3-0_20250805_084559.json",
+      "task_id": "3-0",
+      "steps": 10,
+      "last_action": "Since all previous attempts to interact with objects haven't yielded results, I'll try a different approach to verify if the tomato is actually in the microwave now.\n\nACTION look",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_4-0_20250805_084558.json",
+      "task_id": "4-0",
+      "steps": 10,
+      "last_action": "I notice that the initial observation didn't mention any drawers belonging to desk 1, only standalone drawers numbered 1-6. Let me try examining one of those standalone drawers instead.\n\ngo to drawer 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_2-0_20250805_084554.json",
+      "task_id": "2-0",
+      "steps": 10,
+      "last_action": "ACTION go to microwave 1",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_1-1_20250805_084554.json",
+      "task_id": "1-1",
+      "steps": 10,
+      "last_action": "examine soapbar 4",
+      "final_reward": false
+    },
+    {
+      "filename": "failure_3-1_20250805_084554.json",
+      "task_id": "3-1",
+      "steps": 10,
+      "last_action": "go to countertop 1",
+      "final_reward": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "average": [
+    0.3208955223880597
+  ],
+  "0": {
+    "eval_out_of_distribution": [
+      0.6666666666666666
+    ]
+  },
+  "1": {
+    "eval_out_of_distribution": [
+      0.3548387096774194
+    ]
+  },
+  "2": {
+    "eval_out_of_distribution": [
+      0.08695652173913043
+    ]
+  },
+  "3": {
+    "eval_out_of_distribution": [
+      0.047619047619047616
+    ]
+  },
+  "4": {
+    "eval_out_of_distribution": [
+      0.3888888888888889
+    ]
+  },
+  "5": {
+    "eval_out_of_distribution": [
+      0.35294117647058826
+    ]
+  }
+}
